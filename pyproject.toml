@@ -1,6 +1,6 @@
 [build-system]
 # Modern setuptools ကို build tool အဖြစ် သတ်မှတ်
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=82.0.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
